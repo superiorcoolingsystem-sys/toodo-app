@@ -1,0 +1,1 @@
+# TODO App - Complete! All steps done.&#10;&#10;## Final Features:&#10;- Form adds tasks to table with priority&#10;- ⭐ Favorite toggle (💖 when active, gold bg, persists)&#10;- 🗑️ Delete removes task/row, persists&#10;- localStorage persistence (reload page, tasks remain)&#10;- Form clears after add&#10;- Load tasks on page load&#10;&#10;Test: Open index.html in browser.
